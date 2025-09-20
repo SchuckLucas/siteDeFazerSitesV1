@@ -1,0 +1,61 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#bt_adicionar {
+  background-image: radial-gradient(circle, #2984d1, #51a2ff);
+  border-radius: 50%;
+  border: none;
+  outline: none;
+  color: #fff;
+  width: 75px;
+  height: 75px;
+  font-size: 25px;
+  position: fixed;
+  right: 50px;
+  bottom: 50px;
+  cursor: pointer;
+}
+
+#bt_adicionar,
+.itens {
+  transition: transform 0.2s ease 0s;
+}
+
+#bt_adicionar:hover {
+  background-image: radial-gradient(circle, #2984d1bf, #51a2ffbf);
+  transform: scale(1.05);
+}
+
+#bt_adicionar:active {
+  transform: translateY(4px);
+}
+
+.caixas {
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 15px;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+  position: fixed;
+  visibility: hidden;
+}
+
+.itens {
+  background-color: #e4e4e7;
+  border-radius: 5px;
+  padding: 20px;
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+
+.itens:hover {
+  background-color: #d4d4d8;
+}
+
+.itens:active {
+  transform: scale(1.05);
+}
